@@ -1,0 +1,94 @@
+/* RESET */
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif; }
+
+/* BODY GENERAL */
+body {
+    color:white;
+    font-size:18px;
+    line-height:1.6;
+    text-align:center;
+    margin:0;
+}
+
+/* HEADER */
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background: rgba(0,0,0,0.5);
+}
+header h1 { color:#00d4ff; font-size:36px; }
+nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; font-size:20px; transition:0.3s; }
+nav a:hover { color:#00ffa6; }
+
+/* CONTAINER */
+.container { padding:80px 20px; }
+
+/* PHOTO PROFIL */
+.photo { width:220px; border-radius:50%; border:4px solid #00d4ff; margin:20px; }
+
+/* BOUTONS */
+.btn {
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:#00d4ff;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:20px;
+    transition:0.3s;
+}
+.btn:hover { background:#00ffa6; transform:scale(1.1); }
+
+/* CARTES PROJETS */
+.card {
+    background: rgba(255,255,255,0.9);
+    color:black;
+    padding:30px;
+    margin:25px auto;
+    width:65%;
+    border-radius:20px;
+    box-shadow:0 12px 35px rgba(0,0,0,0.4);
+    text-align:left;
+}
+.card h3 { font-size:26px; margin-bottom:12px; }
+.card p { font-size:18px; }
+.card:hover { transform:translateY(-10px); }
+
+/* COMPETENCES */
+.skill { width:65%; margin:25px auto; text-align:left; }
+.skill p { font-size:18px; margin-bottom:5px; }
+.bar { background:#ddd; height:14px; border-radius:7px; overflow:hidden; margin-bottom:10px; }
+.bar div { height:14px; border-radius:7px; }
+.web { width:85%; background:#00d4ff; }
+.java { width:75%; background:#00ffa6; }
+.python { width:70%; background:#ff9f43; }
+
+/* FORMULAIRE CONTACT */
+.contact-form {
+    display:flex;
+    flex-direction:column;
+    width:60%;
+    margin:20px auto;
+    background: rgba(0,0,0,0.5);
+    padding:20px;
+    border-radius:15px;
+}
+.contact-form input { padding:14px; margin:12px 0; border-radius:10px; border:none; font-size:18px; }
+.contact-form button {
+    padding:14px; margin-top:12px;
+    background:#00d4ff; border:none; border-radius:25px;
+    font-weight:bold; color:black; font-size:18px;
+    cursor:pointer; transition:0.3s;
+}
+.contact-form button:hover { background:#00ffa6; transform:scale(1.05); }
+
+/* BACKGROUND PAR PAGE */
+body.accueil { background: url('images/img1.jpeg') no-repeat center center fixed; background-size: cover; }
+body.apropos { background: url('images/img2.jpeg') no-repeat center center fixed; background-size: cover; }
+body.competences { background: url('images/img3.jpeg') no-repeat center center fixed; background-size: cover; }
+body.contact { background: url('images/img4.jpeg') no-repeat center center fixed; background-size: cover; }
+body.projets { background: url('images/img5.jpeg') no-repeat center center fixed; background-size: cover; }
